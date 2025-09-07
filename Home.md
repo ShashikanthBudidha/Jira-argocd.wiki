@@ -59,11 +59,9 @@ Purpose: Create an Argo CD Application that instructs Argo CD to deploy the Jira
 
 * Adding repositories to Argo CD
 Add a Git repository (SSH):
-
-argocd repo add git@github.com:your-org/jira-helm.git --ssh-private-key-path ~/.ssh/id_rsa
+`argocd repo add git@github.com:your-org/jira-helm.git --ssh-private-key-path ~/.ssh/id_rsa`
 
 * Create the Application
-Apply using kubectl:
-
-kubectl apply -f application-git-helm.yaml
+ Apply using kubectl:
+`kubectl apply -f application-git-helm.yaml`
 
