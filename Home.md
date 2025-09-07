@@ -53,7 +53,7 @@ kubectl get pods -n argocd
 
 4.Configure an Ingress resource for Argo CD to enable browser access via your chosen domain (use the file given ingress folder)
 
-Step 2 — Create Argo CD Application for deploying Jira using Helm
+# Step 2 — Create Argo CD Application for deploying Jira using Helm
 
 Purpose: Create an Argo CD Application that instructs Argo CD to deploy the Jira Helm chart into your target Kubernetes namespace/cluster, and to manage future updates automatically if desired.
 
