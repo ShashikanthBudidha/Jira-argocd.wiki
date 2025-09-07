@@ -20,21 +20,6 @@ Familiarity with the [Helm package manager](https://helm.sh/)
 
 🏗️ Infrastructure Requirements
 
-Storage
-
-Configured local home and shared home volumes for Jira.
-
-If using a cloud provider, update storage configuration to match your storage class.
-
-Database
-
-A database version that is compatible with the Jira release you plan to deploy.
-
-Refer to Atlassian Supported Platforms
- for details.
-
-Infrastructure Requirements
-
 Storage: Configured shared home and local home volumes for Jira (make use of the files available in storage folder for creating PVC for shared and local home).
 
 Database: A compatible database version supported by the Jira release you are deploying (refer to Atlassian Supported Platforms).
