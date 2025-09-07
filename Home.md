@@ -1,21 +1,37 @@
-Welcome to the Jira-argocd wiki!
-# Prerequisites
+Prerequisites
 
-Before deploying Jira on Kubernetes using Argo CD, ensure the following:
+Before deploying Jira on Kubernetes using Argo CD, make sure you have the following:
 
-* Knowledge Requirements
-> Basic understanding of [Kubernetes](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/)
-> concepts.
+📘 Knowledge Requirements
 
-> Familiarity with [Helm](https://helm.sh/) package manager.
+Basic understanding of [Kubernetes concepts](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/)
 
-* Tools & Versions
+Familiarity with the [Helm package manager](https://helm.sh/)
 
-> [kubectl](https://kubernetes.io/docs/tasks/tools/)
- v1.21 or later (must be compatible with your Kubernetes cluster).
 
-> [helm](https://helm.sh/docs/intro/install/)
-  v3.3 or later.
+🛠️ Tools & Versions
+
+[kubectl](https://kubernetes.io/docs/tasks/tools/)
+ v1.21 or later
+(must be compatible with your Kubernetes cluster).
+
+[helm](https://helm.sh/docs/intro/install/)
+ v3.3 or later
+
+🏗️ Infrastructure Requirements
+
+Storage
+
+Configured local home and shared home volumes for Jira.
+
+If using a cloud provider, update storage configuration to match your storage class.
+
+Database
+
+A database version that is compatible with the Jira release you plan to deploy.
+
+Refer to Atlassian Supported Platforms
+ for details.
 
 Infrastructure Requirements
 
@@ -56,11 +72,11 @@ Step 2 — Create Argo CD Application for deploying Jira using Helm
 
 Purpose: Create an Argo CD Application that instructs Argo CD to deploy the Jira Helm chart into your target Kubernetes namespace/cluster, and to manage future updates automatically if desired.
 
-Adding repositories to Argo CD
+* Adding repositories to Argo CD
 Add a Git repository (SSH):
 argocd repo add git@github.com:your-org/jira-helm.git --ssh-private-key-path ~/.ssh/id_rsa
 
-Create the Application
+* Create the Application
 Apply using kubectl:
 kubectl apply -f application-git-helm.yaml
 
