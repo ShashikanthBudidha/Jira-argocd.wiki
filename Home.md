@@ -3,21 +3,19 @@ Welcome to the Jira-argocd wiki!
 
 Before deploying Jira on Kubernetes using Argo CD, ensure the following:
 
-Knowledge Requirements
+* Knowledge Requirements
+> Basic understanding of [Kubernetes](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/)
+> concepts.
 
-Basic understanding of [Kubernetes](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/)
- concepts.
+> Familiarity with [Helm](https://helm.sh/) package manager.
 
-Familiarity with [Helm](https://helm.sh/)
- package manager.
+* Tools & Versions
 
-Tools & Versions
-
-[kubectl](https://kubernetes.io/docs/tasks/tools/)
+> [kubectl](https://kubernetes.io/docs/tasks/tools/)
  v1.21 or later (must be compatible with your Kubernetes cluster).
 
-[helm](https://helm.sh/docs/intro/install/)
- v3.3 or later.
+> [helm](https://helm.sh/docs/intro/install/)
+  v3.3 or later.
 
 Infrastructure Requirements
 
